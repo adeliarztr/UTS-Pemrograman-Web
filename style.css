@@ -1,0 +1,415 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; 
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #8B4513;
+    font-weight: 700;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #8B4513;
+}
+
+/* Section Base */
+.section {
+    padding: 100px 80px;
+    text-align: center;
+}
+
+/* Home Section */
+.home {
+    position: relative;
+    background: url('images/candi.jpg') center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.home .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1;
+}
+
+.home .content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    padding: 20px;
+}
+
+.home h1 {
+    font-size: 2.8em;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.home p {
+    font-size: 1.1em;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #c9975d;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s ease;
+    font-weight: 500;
+}
+
+.btn:hover {
+    background-color: #b78246;
+    transform: scale(1.05);
+}
+
+/* Menu Section */
+.menu {
+    background-color: #ffffff;
+}
+
+.menu-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+    justify-items: center;
+}
+
+.menu-item {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.menu-item h3 {
+    font-size: 1.2em;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.menu-item p {
+    font-size: 0.95em;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.menu-item .price {
+    font-weight: 600;
+    color: #8B4513;
+    font-size: 1em;
+}
+
+/* Animasi muncul dari bawah */
+.menu-item {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+
+.menu-item.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.about {
+    background-color: #fff6e5; /* warna krem lembut */
+    text-align: center;
+    padding: 100px 200px; 
+}
+
+.about h2 {
+    font-size: 2.2em;
+    color: #3b2f2f;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.about p {
+    font-size: 1.1em;
+    color: #444;
+    line-height: 1.8;
+    max-width: 900px; 
+    margin: 0 auto; 
+}
+
+
+.feedback {
+  background-color: #ffcf77;
+  padding: 100px 200px;
+  text-align: center;
+}
+
+.feedback h2 {
+  font-size: 2.2em;
+  color: #3b2f2f;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.feedback p {
+  color: #444;
+  margin-bottom: 25px;
+}
+
+.feedback form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.feedback input,
+.feedback textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1em;
+}
+
+.feedback button {
+  background-color: #e78c24;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.feedback button:hover {
+  background-color: #b78246;
+  transform: scale(1.05);
+}
+
+
+
+
+/* Service */
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.service-item {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+}
+
+/* Service Section Update */
+.service-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    width: 360px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.service-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* Footer Two Columns */
+.footer {
+    background: #333;
+    color: white;
+    padding: 50px 60px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-map {
+    flex: 1 1 55%;
+}
+
+.footer-info {
+    flex: 1 1 35%;
+}
+
+.footer a {
+    color: #f5a623;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.social-icon {
+    width: 35px;
+    height: 35px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+
+/* Footer */
+.footer {
+    background: #333;
+    color: white;
+    padding: 50px 20px;
+}
+
+.footer a {
+    color: #f5a623;
+    text-decoration: none;
+}
+
+/* ======== STYLING UNTUK BAGIAN DAFTAR PELANGGAN ======== */
+#pelanggan {
+  background: #fff8ef; /* warna krem lembut biar nyatu sama tema */
+  padding: 50px 0;
+  text-align: center;
+}
+
+#pelanggan h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #5c3d2e; /* warna coklat lembut kayak tema kopi */
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* styling tabel */
+#pelanggan table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 85%;
+  max-width: 900px;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* header tabel */
+#pelanggan th {
+  background-color: #f3a847; /* warna kuning kecoklatan lembut */
+  color: white;
+  padding: 12px 10px;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+/* isi tabel */
+#pelanggan td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+  color: #444;
+  font-size: 14px;
+}
+
+/* efek hover */
+#pelanggan tr:hover {
+  background-color: #fff1d6;
+  transition: 0.2s ease-in-out;
+}
+
+/* biar tabel responsif di HP */
+@media (max-width: 768px) {
+  #pelanggan table {
+    width: 95%;
+    font-size: 13px;
+  }
+}
+
+
+
+
+
